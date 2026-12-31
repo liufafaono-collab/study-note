@@ -94,5 +94,5 @@ problem2 稍微复杂一点。首先认为我是从 $l\to r$ 的，然后我永�
 
 不妨枚举 $a,b$，那么答案为 $dis(x,y)+dis(a,z)+dis(b,z)-dis(c,z)$ 的最小值，也就是最大化 $dis(c,z)$。
 
-对于固定的 $a,b$，可以轻松求出可能合法的 $c$ 节点构成的集合（拿 bitset 求出 合法的 $x\to a\to c\to z$ 以及堆成的 $b$，两个 bitset and 起来就行），挂在值 $dis(x,y)+dis(a,z)+dis(b,z)$ 上面，跑完暴力找最优的 $c$ 即可。
+对于固定的 $a,b$，可以轻松求出可能合法的 $c$ 节点构成的集合（拿 bitset 求出 合法的 $x\to a\to c\to z$ 以及对称的 $y\to b\to c\to z$，两个 bitset and 起来就行），挂在值 $dis(x,y)+dis(a,z)+dis(b,z)$ 上面，跑完暴力找最优的 $c$ 即可。
 
